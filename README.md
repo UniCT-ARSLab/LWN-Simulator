@@ -132,3 +132,4 @@ LWN Simulator is distributed under the MIT license. See [LICENSE.txt](./LICENSE.
 - [Kubernetes-Based Real-Time LoRaWAN Emulation Toward Network Digital Twins](https://ieeexplore.ieee.org/abstract/document/11726810)
 - [Performance Modelling of Multi-Hop LoRa-based Networks for IoT Applications](https://scholar.sun.ac.za/server/api/core/bitstreams/08dea152-647b-4a36-b1f4-5b9566e31669/content)
 - [Design and Implementation of LoRaWAN Server Emulator to Test Emerging Application Use-Cases Using Edge Device Models](https://ieeexplore.ieee.org/abstract/document/11792609)
+- [Enhancing LoRaWAN Simulator for Real-World Integration and Research Experimentation](https://ieeexplore.ieee.org/abstract/document/11324054)
