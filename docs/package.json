@@ -17,7 +17,7 @@
     "@tailwindcss/postcss": "^4.0.0",
     "next": "15.1.5",
     "nextra": "4.5.1",
-    "nextra-theme-docs": "4.5.1",
+    "nextra-theme-docs": "patch:nextra-theme-docs@npm%3A4.5.1#~/.yarn/patches/nextra-theme-docs-npm-4.5.1-b152e0b809.patch",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0"

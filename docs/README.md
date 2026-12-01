@@ -6,7 +6,7 @@ GitHub Pages deployment workflow.
 
 The public documentation is available at:
 
-<https://giuseppe-compagnone.github.io/LWN-Simulator/docs>
+<https://unict-arslab.github.io/LWN-Simulator/docs>
 
 Available locales are English (`en`), Italian (`it`), Spanish (`es`), French
 (`fr`) and German (`de`). English is the default locale.

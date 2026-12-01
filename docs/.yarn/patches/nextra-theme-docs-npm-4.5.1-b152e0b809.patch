@@ -1,0 +1,20 @@
+diff --git a/dist/components/locale-switch.js b/dist/components/locale-switch.js
+index 26734ab0f9ad7dc2423047f222587aeaed05549b..695cc7898c146d10ae4a5d8e6ee63b05a8330b06 100644
+--- a/dist/components/locale-switch.js
++++ b/dist/components/locale-switch.js
+@@ -43,7 +43,14 @@ const LocaleSwitch = (t0) => {
+     t3 = (lang) => {
+       const date = new Date(Date.now() + ONE_YEAR);
+       document.cookie = `NEXT_LOCALE=${lang}; expires=${date.toUTCString()}; path=/`;
+-      location.href = addBasePath(pathname.replace(`/${locale}`, `/${lang}`));
++      const appPath = pathname.replace(/\/$/, "");
++      const publicPath = location.pathname.replace(/\/$/, "");
++      const nextPath = appPath.replace(/^\/[^/]+/, `/${lang}`);
++      // Static exports can be served under a prefix that Next's router omits.
++      const destination = publicPath.endsWith(appPath)
++        ? publicPath.slice(0, -appPath.length) + nextPath
++        : addBasePath(nextPath, true);
++      location.href = destination + location.search + location.hash;
+     };
+     $[4] = locale;
+     $[5] = pathname;

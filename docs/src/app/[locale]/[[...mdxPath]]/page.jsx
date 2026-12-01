@@ -29,6 +29,7 @@ export default async function Page(props) {
 
   return (
     <Wrapper toc={toc} metadata={metadata}>
+      <span hidden data-pagefind-filter={`locale:${params.locale}`} />
       <MDXContent {...props} params={params} />
     </Wrapper>
   );

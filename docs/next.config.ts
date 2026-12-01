@@ -1,11 +1,15 @@
 import { NextConfig } from "next";
 import nextra from "nextra";
+import { localizeDocsLinks } from "./src/utils/localizeDocsLinks";
 
 const withNextra = nextra({
   latex: true,
   defaultShowCopyCode: true,
   contentDirBasePath: "/",
   unstable_shouldAddLocaleToLinks: true,
+  mdxOptions: {
+    remarkPlugins: [localizeDocsLinks],
+  },
 });
 
 const isGithubPages = process.env.NEXT_PUBLIC_GITHUB_PAGES === "true";

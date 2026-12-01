@@ -4,3 +4,21 @@
 button[title="Change language"] > svg {
   display: none;
 }
+
+.docs-home-cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.docs-home-cards > .nextra-card {
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.docs-home-cards > .nextra-card > p {
+  margin: 0;
+}
+
+.docs-home-cards > .nextra-card > span:last-child {
+  margin-block-start: auto;
+  padding: 0;
+}

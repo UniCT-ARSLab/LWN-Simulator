@@ -60,10 +60,15 @@ const Sidebar = (props: SidebarProps) => {
             <Link
               className={cn(
                 "sub-section",
-                (isLogsSection || currentSubSection === route.route) && "active",
+                (isLogsSection || currentSubSection === route.route) &&
+                  "active",
               )}
               key={i}
-              href={route.route ? `/${mainSection}/${route.route}` : `/${mainSection}`}
+              href={
+                route.route
+                  ? `/${mainSection}/${route.route}`
+                  : `/${mainSection}`
+              }
             >
               <span className="material-symbols-outlined icon">
                 {route.icon}
@@ -75,7 +80,7 @@ const Sidebar = (props: SidebarProps) => {
 
         <hr />
         <a
-          href="https://giuseppe-compagnone.github.io/LWN-Simulator/docs/"
+          href="https://unict-arslab.github.io/LWN-Simulator/docs/"
           target="_blank"
           className="sub-section"
           rel="noreferrer"

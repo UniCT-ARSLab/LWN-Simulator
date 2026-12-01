@@ -5,7 +5,7 @@ by the web frontend, desktop launcher and Storybook. It keeps common controls
 and interaction patterns consistent across the application.
 
 The deployed component catalog is available at
-<https://giuseppe-compagnone.github.io/LWN-Simulator/storybook/>.
+<https://unict-arslab.github.io/LWN-Simulator/storybook/>.
 
 ## Component groups
 

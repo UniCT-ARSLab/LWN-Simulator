@@ -35,7 +35,7 @@ export const createMenu = (onDisconnect: () => Promise<void>) => {
           label: "Documentation",
           click: async () => {
             await shell.openExternal(
-              "https://giuseppe-compagnone.github.io/LWN-Simulator/docs",
+              "https://unict-arslab.github.io/LWN-Simulator/docs",
             );
           },
         },

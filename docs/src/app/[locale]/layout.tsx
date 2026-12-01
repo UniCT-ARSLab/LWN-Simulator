@@ -1,4 +1,5 @@
 import { Footer, Layout, Navbar } from "nextra-theme-docs";
+import { Search } from "nextra/components";
 import { getPageMap } from "nextra/page-map";
 import Image from "next/image";
 import type { ReactNode } from "react";
@@ -19,6 +20,7 @@ export default async function LocaleLayout({
     <Layout
       navbar={
         <Navbar
+          logoLink={`/${locale}`}
           logo={
             <div className="flex items-center gap-2">
               <Image
@@ -35,6 +37,7 @@ export default async function LocaleLayout({
         />
       }
       pageMap={await getPageMap(`/${locale}`)}
+      search={<Search searchOptions={{ filters: { locale } }} />}
       i18n={[
         { locale: "en", name: "🇬🇧 English" },
         { locale: "it", name: "🇮🇹 Italiano" },

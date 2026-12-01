@@ -26,10 +26,10 @@ logs and live updates through WebSocket connections.
 The user documentation explains installation, configuration, hardware setup,
 simulation controls, profiles, logs and ChirpStack integration:
 
-<https://giuseppe-compagnone.github.io/LWN-Simulator/docs>
+<https://unict-arslab.github.io/LWN-Simulator/docs>
 
 The documentation is available in English, Italian, Spanish, French and
-German. Start with the [Getting Started guide](https://giuseppe-compagnone.github.io/LWN-Simulator/docs/en/getting-started/installation).
+German. Start with the [Getting Started guide](https://unict-arslab.github.io/LWN-Simulator/docs/en/getting-started/installation).
 
 ## Repository structure
 

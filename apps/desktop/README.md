@@ -43,5 +43,5 @@ yarn workspace @lwn-simulator/desktop build
 ```
 
 The root distribution scripts produce platform-specific artifacts for Linux,
-macOS and Windows. See the [distribution documentation](https://giuseppe-compagnone.github.io/LWN-Simulator/docs/en/getting-started/desktop-edition)
+macOS and Windows. See the [distribution documentation](https://unict-arslab.github.io/LWN-Simulator/docs/en/getting-started/desktop-edition)
 for user-facing installation instructions.
